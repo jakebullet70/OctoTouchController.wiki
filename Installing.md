@@ -1,0 +1,1 @@
+As this is not available on the Google store you need to do a few things to install.
