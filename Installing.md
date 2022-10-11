@@ -3,7 +3,11 @@ First thing you need to do is allow installation of non-market apps. You can Goo
 
 https://www.tech-recipes.com/internet/android/android-allow-installation-of-non-market-apps/  
 
-After you have enabled non-market app installation fire up your phone / tablet browser and head to 
+After you have enabled non-market app installation fire up your phone / tablet browser and head to the releases page.  
+https://github.com/jakebullet70/OctoTouchController/releases
+Download the latest version and you should be able to install it.
+
+Note: There are so many variations of Android the above steps might not work for you.
 
 
 
