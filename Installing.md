@@ -4,7 +4,7 @@ First thing you need to do is allow installation of non-market apps. You can Goo
 https://www.tech-recipes.com/internet/android/android-allow-installation-of-non-market-apps/  
 
 After you have enabled non-market app installation fire up your phone / tablet browser and head to the releases page.  
-https://github.com/jakebullet70/OctoTouchController/releases (Download the latest version)
+https://github.com/jakebullet70/OctoTouchController/releases (Download the latest version)  
 Or  
 http://sadlogic.com/octotouchcontroller/OctoTouchController.apk (This will always be the latest version)  
 Install it.
@@ -16,6 +16,8 @@ https://forums.androidcentral.com/
 https://androidforums.com/
 
 Honestly, there are so many flavors and version of Android on many makes / models of devices it's hard to keep up with them all. What works on my devices might not work on yours.
+
+Once you have installed the app you can always check for a new version by going to About screen from the Hamberger menu.
 
 
 
