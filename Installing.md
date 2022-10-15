@@ -7,6 +7,8 @@ After you have enabled non-market app installation fire up your phone / tablet b
 https://github.com/jakebullet70/OctoTouchController/releases (Download the latest version)  
 Or  
 http://sadlogic.com/octotouchcontroller/OctoTouchController.apk (This will always be the latest version)  
+Or in the F-Droid repository  
+https://android.izzysoft.de/repo/info
 Install it.
 
 Note: There are so many variations of Android the above steps might not work for you. In that case it is better to head over to a generic Android support forum and ask questions there on your specific Android version and how to install non-market apps.  
