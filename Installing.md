@@ -1,3 +1,6 @@
+  
+_**Once you have installed the app you can always check for a new version by going to About screen from the Hamburger menu.**_  
+
 As this program is **not** available on the Google store you need to do a few things to install.  
 First thing you need to do is allow installation of non-market apps. You can Google how to do this but the link below is pretty good at explaining it.  
 
@@ -17,9 +20,8 @@ Some support forums below.
 https://forums.androidcentral.com/  
 https://androidforums.com/
 
-Honestly, there are so many flavors and version of Android on many makes / models of devices it's hard to keep up with them all. What works on my devices might not work on yours.
+Honestly, there are so many flavors and version of Android on many makes / models of devices it's hard to keep up with them all. What works on my devices might not work on yours.  
 
-Once you have installed the app you can always check for a new version by going to About screen from the Hamberger menu.
 
 
 
