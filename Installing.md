@@ -20,7 +20,7 @@ Some support forums below.
 https://forums.androidcentral.com/  
 https://androidforums.com/
 
-Honestly, there are so many flavors and version of Android on many makes / models of devices it's hard to keep up with them all. What works on my devices might not work on yours.  
+Honestly, there are so many flavors and version of Android on many makes / models of devices it's impossible to keep up with them all. What works on my devices might not work on yours.  
 
 
 
