@@ -7,4 +7,6 @@ See picture below.
 
 ![2022-12-19_10-45-38](https://user-images.githubusercontent.com/14124210/209147870-0095e819-aa75-4396-9271-1868eb5d7389.png)
 
+After you have created or selected a new theme restart the app.
+
 
