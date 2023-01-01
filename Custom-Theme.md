@@ -1,5 +1,3 @@
-** Coming in next version ** 
-
 You can now create your own color theme. From the main screen touch the hamburger menu and select 'themes'
 
 By touching the spinner at the bottom and selecting custom you can then touch areas of the screen to change the selected colors.  
