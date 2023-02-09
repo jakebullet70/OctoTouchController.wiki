@@ -1,4 +1,4 @@
-Setting SYSTEM permission in Octoprint. (Version > V1.2.9)
+Setting SYSTEM permission in Octoprint. (OctoTouchController Version > V1.2.9)
 
 To allow OctoTouchController to have access to the system command you need to add the system permission to the user. 
 
