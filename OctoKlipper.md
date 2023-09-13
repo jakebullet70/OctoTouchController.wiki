@@ -1,0 +1,1 @@
+Notes here on getting everything setup for using Klipper in OctoPrint
