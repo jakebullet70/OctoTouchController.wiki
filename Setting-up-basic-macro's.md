@@ -78,24 +78,29 @@ Code follows:
 >     
 >     
 >     
-> [gcode_macro CANCEL_PRINT]
-> rename_existing: BASE_CANCEL_PRINT
-> gcode:
->     SET_IDLE_TIMEOUT TIMEOUT={printer.configfile.settings.idle_timeout.timeout} ; set timeout back to configured value
->     CLEAR_PAUSE
-> 	
-> 	########################################################################################
-> 	# unrem below if you use an SD card
-> 	#SDCARD_RESET_FILE 
-> 	########################################################################################
-> 	
->     PRINT_END
->     BASE_CANCEL_PRINT
-> 	
+> [gcode_macro CANCEL_PRINT]  
+> rename_existing: BASE_CANCEL_PRINT  
+> gcode:  
+>     SET_IDLE_TIMEOUT TIMEOUT={printer.configfile.settings.idle_timeout.timeout} ; set timeout back to configured value  
+>     CLEAR_PAUSE  
+>  
+> 	########################################################################################  
+> 	# unrem below if you use an SD card  
+> 	#SDCARD_RESET_FILE  
+> 	########################################################################################  
+>   	
+>     PRINT_END  
+>     BASE_CANCEL_PRINT  
+>
+> [gcode_macro M600]  
+> gcode:  
+>     PAUSE                ; Pause  
 
-> [gcode_macro M600]
-> gcode:
->     PAUSE                ; Pause
+
+Once you have added these to your printer.cfg file you can change the Octoprint printer GCode scripts.
+
+![image](https://github.com/jakebullet70/OctoTouchController/assets/14124210/b23ba32c-5dde-41c2-aedb-6e28ac1208ae)
+
 
 
 	
