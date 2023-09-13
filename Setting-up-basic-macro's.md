@@ -109,6 +109,9 @@ Once you have added these to your printer.cfg file you can change the Octoprint 
 
 
 ---------------------------------------------------------------------------------------
-All of this was taken from https://ellis3dp.com/Print-Tuning-Guide/articles/useful_macros/pause_resume_filament.html#cancel and adapted to what works for me and should work for you too. If you really want to tune your printer his guide is excellent!
+All of this was taken from https://ellis3dp.com/Print-Tuning-Guide/articles/useful_macros/pause_resume_filament.html#cancel and adapted to what works for me and should work for you too. 
+~~~
+If you really want to tune your printer his guide is excellent!
+~~~
 
 
