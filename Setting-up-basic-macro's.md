@@ -102,23 +102,13 @@ Code follows below:
 
 		
 
-
-
+>
 Once you have added these to your printer.cfg file you can change the Octoprint printer GCode scripts.
 
 ![image](https://github.com/jakebullet70/OctoTouchController/assets/14124210/b23ba32c-5dde-41c2-aedb-6e28ac1208ae)
 
 
-
-	
-
-
-
-
-
-
-
 ---------------------------------------------------------------------------------------
-Most of this was taken from https://ellis3dp.com/Print-Tuning-Guide/articles/useful_macros/pause_resume_filament.html#cancel and adapted to what works for me and should work for you too.
+All of this was taken from https://ellis3dp.com/Print-Tuning-Guide/articles/useful_macros/pause_resume_filament.html#cancel and adapted to what works for me and should work for you too. If you really want to tune your printer his guide is excellent!
 
 
