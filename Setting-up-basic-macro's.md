@@ -103,7 +103,10 @@ Code follows below:
 		
 
 >
-Once you have added these to your printer.cfg file you can change the Octoprint printer GCode scripts.
+>
+**Once you have added these to your printer.cfg file you can change the Octoprint printer GCode scripts.**
+>
+>
 
 ![image](https://github.com/jakebullet70/OctoTouchController/assets/14124210/b23ba32c-5dde-41c2-aedb-6e28ac1208ae)
 
