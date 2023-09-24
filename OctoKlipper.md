@@ -12,9 +12,23 @@ To make OctoTouchController (OctoTC) work for OctoKlipper you need to add some c
 2. RESUME
 3. CANCEL_PRINT
 4. M600
+5. G29 (optional if you have auto bed leveling)
 
 Code follows below:  
 
+	[gcode_macro G29]
+	gcode:
+		# optional: if you have auto bed leveling use this
+		# or call your own custom macro from here
+		G28
+		M117 Heating the bed
+		M140 S60
+		M190 S60
+		M117 Calibrating...
+		BED_MESH_CALIBRATE
+		SAVE_CONFIG
+		G1 X0 Y0 Z5 F4000
+		M117 All done
 
 
 	[gcode_macro PAUSE]
