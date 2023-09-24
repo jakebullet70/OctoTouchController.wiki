@@ -20,6 +20,7 @@ Code follows below:
 	gcode:
 		# optional: if you have auto bed leveling use this
 		# or call your own custom macro from here
+		BED_MESH_CLEAR
 		G28
 		M117 Heating the bed
 		M140 S60
