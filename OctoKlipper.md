@@ -1,10 +1,9 @@
-(V2.0 - work in progress - not applicable now)
 
-Notes here on getting everything setup for using Klipper in OctoPrint
+Notes here on getting everything setup for using Klipper in OctoPrint  
+**Make sure your OctoKlipper plugin is installed and working.**
 
 ## Setting up basic macros
 
-(V2.0 - work in progress - not applicable now)
 
 To make OctoTouchController (OctoTC) work for OctoKlipper you need to add some common macros to your printer.cfg file. These are:
 
