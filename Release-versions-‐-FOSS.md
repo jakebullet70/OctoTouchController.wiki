@@ -5,7 +5,7 @@ Note: The non open source Google code is included on every device that uses the 
 Which one should I install?  
 Feature wise they are the same. It really does not matter.  
   
-If you have a **pre Android 4.4** device you ***must*** install OctoTouchController.apk  
+If you have a ***pre Android 4.4*** device you ***must*** install OctoTouchController.apk  
 Android 4.4 and above can use OctoTouchController_foss.apk if you want to but OctoTouchController.apk also will run fine.  
 
 
