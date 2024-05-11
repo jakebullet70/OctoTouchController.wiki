@@ -13,7 +13,10 @@ To make OctoTouchController (OctoTC) work for OctoKlipper you need to add some c
 4. M600
 5. G29 (optional if you have auto bed leveling)
 
-Code follows below:  
+Code follows below: 
+ 
+	[pause_resume]
+	#recover_velocity: 50.
 
 	[gcode_macro PAUSE]
 	rename_existing: BASE_PAUSE
